@@ -1,0 +1,6 @@
+{
+  "name": "WAS – WhatsApp Smart Scheduler",
+  "description": "Manage eligible WhatsApp Business conversations, review incoming messages, prevent duplicates, and schedule approved forwards with one common sending time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
